@@ -1,17 +1,31 @@
-# 👥 HR Employee Data & Salary Benchmarking Analysis (SQL Subqueries)
+# HR Employee Salary Analysis (SQL)
 
-## 📌 Project Overview
-This project solves complex business questions surrounding employee salaries, department headcount, and management hierarchy using advanced SQL nested subqueries.
+MySQL script using the classic `EMP` / `DEPT` schema to practice subqueries, grouping, and salary benchmarking questions.
 
-## 🗄️ Database Schema
-- **DEPT**: `DEPTNO`, `DNAME`, `LOC`
-- **EMP**: `EMPNO`, `ENAME`, `JOB`, `MGR`, `HIREDATE`, `SAL`, `DEPTNO`
+## Tables
 
-## 💡 Key Insights & SQL Solutions
-- **Salary Benchmarking**: Identified employees earning above the company average salary and above specific leadership benchmarks (e.g., KING, BLAKE).
-- **Department Headcount Filtering**: Computed departments with employee counts greater than Department 10 using `HAVING COUNT() > Subquery`.
-- **N-th Highest Salary**: Wrote subquery logic to determine the 3rd highest salary across the organization.
+- `DEPT`: `DEPTNO`, `DNAME`, `LOC`
+- `EMP`: `EMPNO`, `ENAME`, `JOB`, `MGR`, `HIREDATE`, `SAL`, `DEPTNO`
 
-## 🛠️ Tech Stack
-- Database: MySQL
-- SQL Concepts: Subqueries, Nested Queries, `GROUP BY`, `HAVING`, Aggregation
+## Questions Covered
+
+- Employees earning more than (or equal to) employee `7839` (`KING`)
+- Employees in the same department as employee `7839`
+- Employees earning above the company average salary
+- Employees hired before `BLAKE`
+- Employees earning between `BLAKE` and `KING`
+- Departments with more employees than Department `10` (`HAVING COUNT(...) > subquery`)
+- Finding the 3rd highest salary with nested subqueries
+
+## Files
+
+- `hr_salary_analysis.sql` — table creation, sample inserts, and all practice queries
+
+## How to Run
+
+1. Open MySQL Workbench (or any MySQL 8 client).
+2. Run `hr_salary_analysis.sql` top to bottom to create the `record` database, populate `DEPT` and `EMP`, and execute the queries.
+
+## Notes
+
+Some queries are working practice drafts from when I was learning nested subqueries (for example, query #4 and #8 can be tightened further). Keeping them documented as part of my SQL practice repo.
