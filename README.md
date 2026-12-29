@@ -29,3 +29,4 @@ MySQL script using the classic `EMP` / `DEPT` schema to practice subqueries, gro
 ## Notes
 
 Some queries are working practice drafts from when I was learning nested subqueries (for example, query #4 and #8 can be tightened further). Keeping them documented as part of my SQL practice repo.
+
